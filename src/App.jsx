@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { createClient } from '@supabase/supabase-js';
 import { Eye, EyeOff, MapPin, LogOut, Store, UserRound, ShieldCheck } from 'lucide-react';
 
